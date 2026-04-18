@@ -1,4 +1,4 @@
-# The IgKnight — Learn, Build, and Execute Code in the Cloud
+# The IgKnight — Learn, Build, and Practise Code
 
 IgKnight is a developer-focused platform designed to help users learn programming, build real-world projects, and execute code directly in the browser using a secure, containerized environment.
 
