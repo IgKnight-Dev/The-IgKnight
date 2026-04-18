@@ -1,38 +1,49 @@
-# The IgKnight — Learn, Build, and Practise Code
+# The IgKnight — Learn, Build, and Practise and Execute Code
 
-IgKnight is a developer-focused platform designed to help users learn programming, build real-world projects, and execute code directly in the browser using a secure, containerized environment.
+The IgKnight is a developer-focused platform designed to help users learn programming, build real-world projects, and execute code directly in the browser using a secure, containerized environment.
+
+It combines structured learning, hands-on practice, and real-world system understanding to prepare developers not just for interviews, but for long-term success in technology.
 
 ---
 
-## What is IgKnight?
+## What is The IgKnight?
 
-IgKnight is an online coding platform that combines:
+IgKnight is an online coding platform that provides:
 
-- Interactive learning  
-- Real-time code execution  
-- Hands-on development experience  
+- Interactive learning with structured documentation  
+- Real-time code execution through online compilers  
+- Practice-driven development using coding problems and assignments  
 
-Unlike traditional learning platforms, IgKnight focuses on practical implementation and real-world system understanding.
+Unlike traditional platforms, IgKnight focuses on practical implementation and system-level understanding.
+
+---
+
+## Mission
+
+To help developers move from fundamentals to mastery through structured learning, real-world projects, and continuous practice.
+
+---
+
+## Why The IgKnight?
+
+There is a clear gap between academic learning and real-world industry requirements.
+
+IgKnight was built to bridge that gap by:
+
+- Providing structured and focused learning paths  
+- Emphasizing hands-on implementation over passive learning  
+- Helping developers build confidence through practice  
 
 ---
 
 ## Core Features
 
-- Docker-based code execution engine  
-- Multi-language support (Java, Python, C#, and more)  
-- Real-time code compilation and execution  
-- Integrated testing and validation  
-- Structured developer-focused learning  
-
----
-
-## Why IgKnight?
-
-Most platforms focus only on theory. IgKnight is built to:
-
-- Bridge the gap between learning and real-world development  
-- Help developers understand how systems actually work  
-- Provide hands-on experience with real execution environments  
+- Online compilers for multiple programming languages  
+- Coding practice problems and real-time execution  
+- MCQ-based assessments and assignments  
+- Interview preparation questions and modules  
+- Structured technical documentation across multiple technologies  
+- Clear learning roadmaps for different tech stacks  
 
 ---
 
@@ -50,36 +61,39 @@ IgKnight is built using modern technologies:
 ## Use Cases
 
 - Practicing coding problems  
-- Learning backend and system design concepts  
-- Running code in an isolated environment  
-- Understanding how real-world platforms execute code  
+- Preparing for technical interviews  
+- Learning new technologies through structured documentation  
+- Running and testing code in an isolated environment  
+- Understanding how real-world systems execute code  
 
 ---
 
-## Explore the Platform
+## Platform
 
-https://your-igknight-link
+https://theigknight.com/
 
 ---
 
 ## Vision
 
-IgKnight aims to become a platform where developers not only learn programming, but also understand how software systems work under the hood.
+IgKnight aims to become a platform where developers not only learn programming, but also understand how software systems work in real-world environments.
 
 ---
 
-## Related Content
+## Community
 
-- Technical articles on system design and .NET  
-- Logging, testing, and execution engine concepts  
-- Real-world implementation insights  
+The IgKnight was created to bring clarity to developers who are overwhelmed by scattered learning resources.
+
+Instead of fragmented tutorials, the platform provides structured content, guided practice, and a focused learning experience.
+
+The goal is to build a community centered around learning, building, and continuous improvement.
 
 ---
 
 ## Contributing
 
 This repository represents the vision and architecture of IgKnight.  
-More technical modules and open-source components will be shared soon.
+More technical modules and open-source components will be shared over time.
 
 ---
 
